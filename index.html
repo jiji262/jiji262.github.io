@@ -95,7 +95,7 @@
 				
 				<section class="switch-part switch-part2">
 					<div class="widget tagcloud" id="js-tagcloud">
-						<a href="/tags/Github/" style="font-size: 10px;">Github</a> <a href="/tags/Hexo/" style="font-size: 10px;">Hexo</a> <a href="/tags/IIFE/" style="font-size: 10px;">IIFE</a> <a href="/tags/karma/" style="font-size: 10px;">karma</a> <a href="/tags/mocha/" style="font-size: 10px;">mocha</a> <a href="/tags/react/" style="font-size: 10px;">react</a> <a href="/tags/sinon/" style="font-size: 10px;">sinon</a> <a href="/tags/webpack/" style="font-size: 10px;">webpack</a> <a href="/tags/前端/" style="font-size: 20px;">前端</a> <a href="/tags/前端基础/" style="font-size: 10px;">前端基础</a>
+						<a href="/tags/Github/" style="font-size: 10px;">Github</a> <a href="/tags/Hexo/" style="font-size: 10px;">Hexo</a> <a href="/tags/IIFE/" style="font-size: 10px;">IIFE</a> <a href="/tags/coverage/" style="font-size: 10px;">coverage</a> <a href="/tags/karma/" style="font-size: 15px;">karma</a> <a href="/tags/mocha/" style="font-size: 10px;">mocha</a> <a href="/tags/react/" style="font-size: 15px;">react</a> <a href="/tags/sinon/" style="font-size: 10px;">sinon</a> <a href="/tags/webpack/" style="font-size: 15px;">webpack</a> <a href="/tags/前端/" style="font-size: 20px;">前端</a> <a href="/tags/前端基础/" style="font-size: 10px;">前端基础</a>
 					</div>
 				</section>
 				
@@ -156,8 +156,8 @@
     <article id="post-react-testing-with-karma-and-webpack-and-coverage-report" class="article article-type-post" itemscope itemprop="blogPost">
   
     <div class="article-meta">
-      <a href="/2016/07/22/react-testing-with-karma-and-webpack-and-coverage-report/" class="article-date">
-  	<time datetime="2016-07-22T09:15:41.000Z" itemprop="datePublished">2016-07-22</time>
+      <a href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/" class="article-date">
+  	<time datetime="2016-07-26T12:10:00.000Z" itemprop="datePublished">2016-07-26</time>
 </a>
     </div>
   
@@ -166,11 +166,22 @@
       <input type="hidden" class="isFancy" />
     
     
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="article-title" href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/">手把手教你为React Boilerplate添加测试代码覆盖率报告</a>
+    </h1>
+  
+
+      </header>
+      
+    
     <div class="article-entry" itemprop="articleBody">
       
-        <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在上一篇文章中，jiji262从零开始创建了一个react的boilerplate，并使用webpack进行build，使其支持ES6，同时使用karma＋mocha等进行单元测试。虽然单元测试有了，但是代码中哪些写了测试，哪些没写呢？本文就将在上一篇文章的基础上为其增加生成代码覆盖率的功能。</p>
+        <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>中，jiji262从零开始创建了一个react的boilerplate，并使用webpack进行build，使其支持ES6，同时使用karma＋mocha等进行单元测试。虽然单元测试有了，但是代码中哪些写了测试，哪些没写呢？本文就将在<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>的基础上为其增加生成代码覆盖率的功能。</p>
 <h3 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h3><p>本文的最终代码可以在<a href="https://github.com/jiji262/react_boilerplate/tree/master/_tutorial_/react_boilerplate_v8" target="_blank" rel="external">react_boilerplate_v8</a>中查看。</p>
-<h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><h3 id="react-boilerplate代码"><a href="#react-boilerplate代码" class="headerlink" title="react boilerplate代码"></a>react boilerplate代码</h3><p>首先拿到上一篇文章的代码：</p>
+<h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><h3 id="react-boilerplate代码"><a href="#react-boilerplate代码" class="headerlink" title="react boilerplate代码"></a>react boilerplate代码</h3><p>首先拿到<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>的代码：</p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div></pre></td><td class="code"><pre><div class="line"># git clone https://github.com/jiji262/react_boilerplate.git</div><div class="line"></div><div class="line"># cd _tutorial_/react_boilerplate_v6</div></pre></td></tr></table></figure>
 <p>在正式开始之前，我们将对之前的代码做一些简单的修改，<code>app</code>目录用于存放源代码，<code>test</code>目录用于存放测试文件，文件结构如下：</p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div></pre></td><td class="code"><pre><div class="line">|____app</div><div class="line">| |____components</div><div class="line">| | |____FooBar.js</div><div class="line">| | |____HelloWorld.js</div><div class="line">| |____index.js</div><div class="line">|____test</div><div class="line">| |____components</div><div class="line">| | |____HelloWorld-spec.js</div><div class="line">| |____index.spec.js</div></pre></td></tr></table></figure>
@@ -205,6 +216,10 @@
     <div class="article-info article-info-index">
       
       
+	<div class="article-tag tagcloud">
+		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/coverage/">coverage</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/karma/">karma</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/react/">react</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/webpack/">webpack</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li></ul>
+	</div>
+
       
       
       
