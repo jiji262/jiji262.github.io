@@ -1,903 +1,811 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
+<!doctype html>
+
+
+
   
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" >
-  <title>jiji262@前端笔记</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta property="og:type" content="website">
+
+
+<html class="theme-next pisces use-motion" lang="zh-Hans">
+<head>
+  <meta charset="UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+
+
+
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css" />
+
+
+
+
+  
+  
+  
+  
+
+  
+    
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+    
+    <link href="//fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic&subset=latin,latin-ext" rel="stylesheet" type="text/css">
+  
+
+
+
+
+
+
+<link href="/lib/font-awesome/css/font-awesome.min.css?v=4.6.2" rel="stylesheet" type="text/css" />
+
+<link href="/css/main.css?v=5.1.0" rel="stylesheet" type="text/css" />
+
+
+  <meta name="keywords" content="Hexo, NexT" />
+
+
+
+
+
+
+
+
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=5.1.0" />
+
+
+
+
+
+
+<meta name="description" content="去留无意，闲看庭前花开花落；宠辱不惊，漫随天外云卷云舒。">
+<meta property="og:type" content="website">
 <meta property="og:title" content="jiji262@前端笔记">
 <meta property="og:url" content="http://jiji262.github.io/index.html">
 <meta property="og:site_name" content="jiji262@前端笔记">
+<meta property="og:description" content="去留无意，闲看庭前花开花落；宠辱不惊，漫随天外云卷云舒。">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="jiji262@前端笔记">
-  
-    <link rel="alternative" href="/atom.xml" title="jiji262@前端笔记" type="application/atom+xml">
-  
-  
-    <link rel="icon" href="/favicon.png">
-  
-  <link rel="stylesheet" href="/css/style.css">
+<meta name="twitter:description" content="去留无意，闲看庭前花开花落；宠辱不惊，漫随天外云卷云舒。">
+
+
+
+<script type="text/javascript" id="hexo.configurations">
+  var NexT = window.NexT || {};
+  var CONFIG = {
+    root: '/',
+    scheme: 'Pisces',
+    sidebar: {"position":"post","display":"post"},
+    fancybox: true,
+    motion: true,
+    duoshuo: {
+      userId: '0',
+      author: '博主'
+    },
+    algolia: {
+      applicationID: '',
+      apiKey: '',
+      indexName: '',
+      hits: {"per_page":10},
+      labels: {"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}
+    }
+  };
+</script>
+
+
+
+  <link rel="canonical" href="http://jiji262.github.io/"/>
+
+
+
+
+
+  <title> 归档 | jiji262@前端笔记 </title>
 </head>
 
-<body>
-  <div id="container">
-    <div class="left-col">
-    <div class="overlay"></div>
-<div class="intrude-less">
-	<header id="header" class="inner">
-		<a href="/" class="profilepic">
-			
-			<img src="https://avatars1.githubusercontent.com/u/168751?v=3&amp;s=460" class="js-avatar" style="width: 100%;height: 100%;opacity: 1;">
-			
-		</a>
+<body itemscope itemtype="http://schema.org/WebPage" lang="zh-Hans">
 
-		<hgroup>
-		  <h1 class="header-author"><a href="/">jiji262</a></h1>
-		</hgroup>
+  
 
-		
 
-		
-			<div class="switch-btn">
-				<div class="icon">
-					<div class="icon-ctn">
-						<div class="icon-wrap icon-house" data-idx="0">
-							<div class="birdhouse"></div>
-							<div class="birdhouse_holes"></div>
-						</div>
-						<div class="icon-wrap icon-ribbon hide" data-idx="1">
-							<div class="ribbon"></div>
-						</div>
-						
-						
-					</div>
-					
-				</div>
-				<div class="tips-box hide">
-					<div class="tips-arrow"></div>
-					<ul class="tips-inner">
-						<li>Menu</li>
-						<li>Tags</li>
-						
-						
-					</ul>
-				</div>
-			</div>
-		
 
-		<div class="switch-area">
-			<div class="switch-wrap">
-				<section class="switch-part switch-part1">
-					<nav class="header-menu">
-						<ul>
-						
-							<li><a href="/">主页</a></li>
-				        
-							<li><a href="/archives">所有文章</a></li>
-				        
-						</ul>
-					</nav>
-					<nav class="header-nav">
-						<div class="social">
-							
-								<a class="github" target="_blank" href="https://github.com/jiji262" title="github">github</a>
-					        
 
-					        
 
-					        
-						</div>
-					</nav>
-				</section>
-				
-				
-				<section class="switch-part switch-part2">
-					<div class="widget tagcloud" id="js-tagcloud">
-						<a href="/tags/Github/" style="font-size: 10px;">Github</a> <a href="/tags/Hexo/" style="font-size: 10px;">Hexo</a> <a href="/tags/IIFE/" style="font-size: 10px;">IIFE</a> <a href="/tags/LEMP/" style="font-size: 10px;">LEMP</a> <a href="/tags/Nginx/" style="font-size: 10px;">Nginx</a> <a href="/tags/React/" style="font-size: 10px;">React</a> <a href="/tags/Shadowsocks/" style="font-size: 10px;">Shadowsocks</a> <a href="/tags/Ubuntu/" style="font-size: 10px;">Ubuntu</a> <a href="/tags/async/" style="font-size: 10px;">async</a> <a href="/tags/bagpipe/" style="font-size: 10px;">bagpipe</a> <a href="/tags/coverage/" style="font-size: 10px;">coverage</a> <a href="/tags/flux/" style="font-size: 10px;">flux</a> <a href="/tags/karma/" style="font-size: 15px;">karma</a> <a href="/tags/mocha/" style="font-size: 10px;">mocha</a> <a href="/tags/nodejs/" style="font-size: 10px;">nodejs</a> <a href="/tags/react/" style="font-size: 15px;">react</a> <a href="/tags/sinon/" style="font-size: 10px;">sinon</a> <a href="/tags/webpack/" style="font-size: 15px;">webpack</a> <a href="/tags/前端/" style="font-size: 20px;">前端</a> <a href="/tags/前端基础/" style="font-size: 15px;">前端基础</a> <a href="/tags/工具/" style="font-size: 10px;">工具</a> <a href="/tags/服务器配置/" style="font-size: 10px;">服务器配置</a> <a href="/tags/网页爬虫/" style="font-size: 10px;">网页爬虫</a> <a href="/tags/翻墙/" style="font-size: 10px;">翻墙</a>
-					</div>
-				</section>
-				
-				
-				
+  
 
-				
-			</div>
-		</div>
-	</header>				
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+
+  <div class="container one-collumn sidebar-position-post  page-archive  ">
+    <div class="headband"></div>
+
+    <header id="header" class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-meta ">
+  
+
+  <div class="custom-logo-site-title">
+    <a href="/"  class="brand" rel="start">
+      <span class="logo-line-before"><i></i></span>
+      <span class="site-title">jiji262@前端笔记</span>
+      <span class="logo-line-after"><i></i></span>
+    </a>
+  </div>
+    
+      <p class="site-subtitle"></p>
+    
 </div>
 
-    </div>
-    <div class="mid-col">
-      <nav id="mobile-nav">
-  	<div class="overlay">
-  		<div class="slider-trigger"></div>
-  		<h1 class="header-author js-mobile-header hide">jiji262</h1>
-  	</div>
-	<div class="intrude-less">
-		<header id="header" class="inner">
-			<div class="profilepic">
-			
-				<img src="https://avatars1.githubusercontent.com/u/168751?v=3&amp;s=460" class="js-avatar" style="width: 100%;height: 100%;opacity: 1;">
-			
-			</div>
-			<hgroup>
-			  <h1 class="header-author">jiji262</h1>
-			</hgroup>
-			
-			<nav class="header-menu">
-				<ul>
-				
-					<li><a href="/">主页</a></li>
-		        
-					<li><a href="/archives">所有文章</a></li>
-		        
-		        <div class="clearfix"></div>
-				</ul>
-			</nav>
-			<nav class="header-nav">
-				<div class="social">
-					
-						<a class="github" target="_blank" href="https://github.com/jiji262" title="github">github</a>
-			        
+<div class="site-nav-toggle">
+  <button>
+    <span class="btn-bar"></span>
+    <span class="btn-bar"></span>
+    <span class="btn-bar"></span>
+  </button>
+</div>
 
-			        
+<nav class="site-nav">
+  
 
-			        
-				</div>
-			</nav>
-		</header>				
-	</div>
+  
+    <ul id="menu" class="menu">
+      
+        
+        <li class="menu-item menu-item-home">
+          <a href="/" rel="section">
+            
+              <i class="menu-item-icon fa fa-fw fa-home"></i> <br />
+            
+            首页
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-about">
+          <a href="/about" rel="section">
+            
+              <i class="menu-item-icon fa fa-fw fa-user"></i> <br />
+            
+            关于
+          </a>
+        </li>
+      
+
+      
+    </ul>
+  
+
+  
 </nav>
 
-      <div class="body-wrap">
-  
-    <article id="post-introduction-to-react-flux" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/11/28/introduction-to-react-flux/" class="article-date">
-  	<time datetime="2016-11-28T12:10:00.000Z" itemprop="datePublished">2016-11-28</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
+
+
+ </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          <div id="content" class="content">
+            
+
+  <section id="posts" class="posts-collapse">
+    <span class="archive-move-on"></span>
+<!-- jiji262
+    <span class="archive-page-counter">
+      
+      
+      
         
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/11/28/introduction-to-react-flux/">手把手教你玩转Rect的flux</a>
-    </h1>
-  
-
-      </header>
       
+      嗯..! 目前共计 8 篇日志。 继续努力。
+    </span>
+-->
     
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p>本文所有代码可以在Github上查看。<br><a href="https://github.com/jiji262/react-flux-demo" target="_blank" rel="external">react-flux-demo</a></p>
-<h1 id="新建React项目"><a href="#新建React项目" class="headerlink" title="新建React项目"></a>新建React项目</h1><p>既然有兴趣打开本文，说明你对React的基本开发应该有所了解。我们教程的第一步就是创建一个新的React项目。我们可以使用一些React Boilerplate项目方便的创建一个新的React项目，比如我之前创建的React Boilerplate：</p>
-<p><a href="https://github.com/jiji262/react_boilerplate" target="_blank" rel="external">react_boilerplate</a></p>
-<p>该React Boilerplate的实现过程，可以参考我之前的文章<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">手把手教你基于ES6架构自己的React Boilerplate项目</a>。</p>
-<p>或者，也可以使用facebook最新推出的一个类似项目：</p>
-<p><a href="https://github.com/facebookincubator/create-react-app" target="_blank" rel="external">create-react-app</a></p>
-<p>我们这里使用<code>facebookincubator/create-react-app</code>:</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div></pre></td><td class="code"><pre><div class="line"></div><div class="line">npm install -g create-react-app</div><div class="line"></div><div class="line">create-react-app todoApp</div><div class="line">cd todoApp/</div><div class="line">npm start</div></pre></td></tr></table></figure>
-<p>然后我们就可以通过访问<code>http://localhost:3000/</code>来查看结果了。</p>
-<h1 id="使用React实现简单的Todo程序（不带flux）"><a href="#使用React实现简单的Todo程序（不带flux）" class="headerlink" title="使用React实现简单的Todo程序（不带flux）"></a>使用React实现简单的Todo程序（不带flux）</h1><p>我们要实现一个简单的todo程序，可以添加、删除todo条目。</p>
-<h2 id="ListContainer-组件"><a href="#ListContainer-组件" class="headerlink" title="ListContainer 组件"></a>ListContainer 组件</h2><p>首先我们需要一个container用于放置todo列表，命名为<code>ListContainer.js</code>，其内容如下：<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div><div class="line">20</div><div class="line">21</div><div class="line">22</div><div class="line">23</div><div class="line">24</div><div class="line">25</div><div class="line">26</div><div class="line">27</div><div class="line">28</div><div class="line">29</div><div class="line">30</div><div class="line">31</div><div class="line">32</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="class"><span class="keyword">class</span> <span class="title">ListContainer</span> <span class="keyword">extends</span> <span class="title">Component</span> </span>&#123;</div><div class="line">  state = &#123;</div><div class="line">    list: []</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  handleAddItem = (newItem) =&gt; &#123;</div><div class="line">    <span class="keyword">var</span> list = <span class="keyword">this</span>.state.list;</div><div class="line">    list.push(newItem);</div><div class="line">    <span class="keyword">this</span>.setState(&#123;</div><div class="line">      list: list</div><div class="line">    &#125;);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  handleRemoveItem = (index) =&gt; &#123;</div><div class="line">   <span class="keyword">this</span>.state.list.splice(index, <span class="number">1</span>);</div><div class="line">    <span class="keyword">this</span>.setState(&#123;</div><div class="line">      list: <span class="keyword">this</span>.state.list</div><div class="line">    &#125;);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  render = () =&gt; &#123;</div><div class="line">    <span class="keyword">return</span> (</div><div class="line">      &lt;div className="col-sm-6 col-md-offset-3"&gt;</div><div class="line">        &lt;div className="col-sm-12"&gt;</div><div class="line">          &lt;h3 className="text-center"&gt; Todo List &lt;/h3&gt;</div><div class="line">          &lt;AddItem add=&#123;this.handleAddItem&#125;/&gt;</div><div class="line">          &lt;List items=&#123;this.state.list&#125; remove=&#123;this.handleRemoveItem&#125;/&gt;</div><div class="line">        &lt;/div&gt;</div><div class="line">      &lt;/div&gt;</div><div class="line">    )</div><div class="line">  &#125;</div><div class="line">&#125;</div></pre></td></tr></table></figure></p>
-<p><code>render</code>函数中来组建dom元素显示todo列表，其中<code>AddItem</code>组件是用来新建todo的，<code>List</code>组件用于显示todo列表项。</p>
-<p>在两个响应函数<code>handleAddItem</code>及<code>handleRemoveItem</code>中，通过<code>setState</code>函数来管理state。</p>
-<h2 id="List-组件"><a href="#List-组件" class="headerlink" title="List 组件"></a>List 组件</h2><p>todo列表项显示组件内容如下：<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div><div class="line">20</div><div class="line">21</div><div class="line">22</div><div class="line">23</div><div class="line">24</div><div class="line">25</div><div class="line">26</div><div class="line">27</div><div class="line">28</div><div class="line">29</div><div class="line">30</div><div class="line">31</div><div class="line">32</div><div class="line">33</div><div class="line">34</div><div class="line">35</div><div class="line">36</div><div class="line">37</div><div class="line">38</div><div class="line">39</div><div class="line">40</div><div class="line">41</div><div class="line">42</div><div class="line">43</div><div class="line">44</div><div class="line">45</div><div class="line">46</div><div class="line">47</div><div class="line">48</div><div class="line">49</div><div class="line">50</div><div class="line">51</div><div class="line">52</div><div class="line">53</div><div class="line">54</div><div class="line">55</div><div class="line">56</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="class"><span class="keyword">class</span> <span class="title">List</span> <span class="keyword">extends</span> <span class="title">Component</span> </span>&#123;</div><div class="line">  <span class="keyword">static</span> defaultProps = &#123;</div><div class="line">          items: [],</div><div class="line">          remove: () =&gt; &#123;&#125;</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  <span class="keyword">static</span> propTypes = &#123;</div><div class="line">      items: React.PropTypes.array.isRequired,</div><div class="line">      remove: React.PropTypes.func.isRequired</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  render = () =&gt; &#123;</div><div class="line">    <span class="keyword">var</span> styles = &#123;</div><div class="line">      uList: &#123;</div><div class="line">        paddingLeft: <span class="number">0</span>,</div><div class="line">        listStyleType: <span class="string">"none"</span></div><div class="line">      &#125;,</div><div class="line">      listGroup: &#123;</div><div class="line">        margin: <span class="string">'5px 0'</span>,</div><div class="line">        borderRadius: <span class="number">5</span></div><div class="line">      &#125;,</div><div class="line">      removeItem: &#123;</div><div class="line">        fontSize: <span class="number">20</span>,</div><div class="line">        float: <span class="string">"left"</span>,</div><div class="line">        position: <span class="string">"absolute"</span>,</div><div class="line">        top: <span class="number">12</span>,</div><div class="line">        left: <span class="number">6</span>,</div><div class="line">        cursor: <span class="string">"pointer"</span>,</div><div class="line">        color: <span class="string">"rgb(222, 79, 79)"</span></div><div class="line">      &#125;,</div><div class="line">      todoItem: &#123;</div><div class="line">        paddingLeft: <span class="number">20</span>,</div><div class="line">        fontSize: <span class="number">17</span></div><div class="line">      &#125;</div><div class="line">    &#125;;</div><div class="line">    <span class="keyword">var</span> listItems = <span class="keyword">this</span>.props.items.map(<span class="function"><span class="keyword">function</span>(<span class="params">item, index</span>)</span>&#123;</div><div class="line">      <span class="keyword">return</span> (</div><div class="line">        <span class="xml"><span class="tag">&lt;<span class="name">li</span> <span class="attr">key</span>=<span class="string">&#123;index&#125;</span> <span class="attr">className</span>=<span class="string">"list-group-item"</span> <span class="attr">style</span>=<span class="string">&#123;styles.listGroup&#125;</span>&gt;</span></span></div><div class="line">          <span class="tag">&lt;<span class="name">span</span></span></div><div class="line">            <span class="attr">className</span>=<span class="string">"glyphicon glyphicon-remove"</span></div><div class="line">            <span class="attr">style</span>=<span class="string">&#123;styles.removeItem&#125;</span></div><div class="line">            <span class="attr">onClick</span>=<span class="string">&#123;this.props.remove.bind(null,</span> <span class="attr">index</span>)&#125;&gt;</div><div class="line">          <span class="tag">&lt;/<span class="name">span</span>&gt;</span></div><div class="line">          <span class="tag">&lt;<span class="name">span</span> <span class="attr">style</span>=<span class="string">&#123;styles.todoItem&#125;</span>&gt;</span></div><div class="line">            &#123;item&#125;</div><div class="line">          <span class="tag">&lt;/<span class="name">span</span>&gt;</span></div><div class="line">        <span class="tag">&lt;/<span class="name">li</span>&gt;</span></div><div class="line">      )</div><div class="line">    &#125;.bind(<span class="keyword">this</span>));</div><div class="line">    <span class="keyword">return</span> (</div><div class="line">      <span class="xml"><span class="tag">&lt;<span class="name">ul</span> <span class="attr">style</span>=<span class="string">&#123;styles.uList&#125;</span>&gt;</span></span></div><div class="line">        &#123;listItems&#125;</div><div class="line">      <span class="tag">&lt;/<span class="name">ul</span>&gt;</span></div><div class="line">    )</div><div class="line">  &#125;</div><div class="line">&#125;;</div></pre></td></tr></table></figure></p>
-<p>其中用于删除的图标上的<code>onClick</code>事件会调用父级组件响应的方法，完成删除操作</p>
-<h2 id="AddItem-组件"><a href="#AddItem-组件" class="headerlink" title="AddItem 组件"></a>AddItem 组件</h2><p>添加新的todo项的组件<code>AddItem.js</code>内容如下：<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div><div class="line">20</div><div class="line">21</div><div class="line">22</div><div class="line">23</div><div class="line">24</div><div class="line">25</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="class"><span class="keyword">class</span> <span class="title">AddItem</span> <span class="keyword">extends</span> <span class="title">Component</span> </span>&#123;</div><div class="line">  <span class="keyword">static</span> defaultProps = &#123;</div><div class="line">          add: () =&gt; &#123;&#125;</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  <span class="keyword">static</span> propTypes = &#123;</div><div class="line">      add: React.PropTypes.func.isRequired</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  handleSubmit = (e) =&gt; &#123;</div><div class="line">    <span class="keyword">if</span>(e.keyCode === <span class="number">13</span>)&#123;</div><div class="line">      <span class="keyword">var</span> newItem = <span class="keyword">this</span>.myTextInput.value;</div><div class="line">      <span class="keyword">this</span>.myTextInput.value = <span class="string">''</span>;</div><div class="line">      <span class="keyword">this</span>.props.add(newItem);</div><div class="line">    &#125;</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  render = () =&gt; &#123;</div><div class="line">    <span class="keyword">return</span> (</div><div class="line">      <span class="xml"><span class="tag">&lt;<span class="name">div</span>&gt;</span></span></div><div class="line">        <span class="tag">&lt;<span class="name">input</span> <span class="attr">type</span>=<span class="string">"text"</span> <span class="attr">ref</span>=<span class="string">&#123;(ref)</span> =&gt;</span> this.myTextInput = ref&#125; className="form-control" placeholder="New Item" onKeyDown=&#123;this.handleSubmit&#125;  /&gt;</div><div class="line">      <span class="tag">&lt;/<span class="name">div</span>&gt;</span></div><div class="line">    )</div><div class="line">  &#125;</div><div class="line">&#125;;</div></pre></td></tr></table></figure></p>
-<p><code>onKeyDown</code>函数处理添加事件的提交，会调用父级组件设置的add方法。</p>
-<h2 id="App-js"><a href="#App-js" class="headerlink" title="App.js"></a>App.js</h2><p>入口文件<code>App.js</code>中引入<code>ListContainer</code>即可：<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div></pre></td><td class="code"><pre><div class="line"><span class="class"><span class="keyword">class</span> <span class="title">App</span> <span class="keyword">extends</span> <span class="title">Component</span> </span>&#123;</div><div class="line">  render() &#123;</div><div class="line">    <span class="keyword">return</span> (</div><div class="line">      &lt;div className="App"&gt;</div><div class="line">        &lt;div className="App-header"&gt;</div><div class="line">          &lt;img src=&#123;logo&#125; className="App-logo" alt="logo" /&gt;</div><div class="line">          &lt;h2&gt;Welcome&lt;/h2&gt;</div><div class="line">        &lt;/div&gt;</div><div class="line">        &lt;div className="App-intro"&gt;</div><div class="line">          &lt;div className="row"&gt;</div><div class="line">            &lt;ListContainer /&gt;</div><div class="line">          &lt;/div&gt;</div><div class="line">        &lt;/div&gt;</div><div class="line">      &lt;/div&gt;</div><div class="line">    );</div><div class="line">  &#125;</div><div class="line">&#125;</div></pre></td></tr></table></figure></p>
-<p>至此，我们可以通过<code>npm start</code>启动应用程序，然后在浏览器中可以通过访问<code>http://localhost:3000/</code>来查看结果了。</p>
-<p>具体代码请移步Github：<br><a href="https://github.com/jiji262/react-flux-demo/tree/master/todoApp" target="_blank" rel="external">react-flux-demo/todoApp</a></p>
-<h1 id="Flux"><a href="#Flux" class="headerlink" title="Flux"></a>Flux</h1><p>Flux并不是一个库或者框架，可以将其简单的理解为一种软件架构方式。在其官方网站上，其原理图如下：</p>
-<p><img src="https://github.com/facebook/flux/raw/master/docs/img/flux-diagram-white-background.png" alt=""></p>
-<p>一下子看上去比较晦涩，特别是在其官方文档中，涉及多个新的名词，如Views, Stores, Dispatcher Actions, Action Types, Action Creators如此等等，一下子使其更加难以理解。</p>
-<p>但是，真正熟悉之后，你会发现，其实其涉及的核心概念也就下面这么几个：</p>
-<p><strong>Actions</strong>：帮助向Dispatcher传递数据的辅助方法；<br><strong>Dispatcher</strong>：接收action，并且向注册的回调函数广播payloads；<br><strong>Stores</strong>：应用程序状态的容器&amp;并且含有注册到Dispatcher的回调函数；<br><strong>Views</strong>：React组件，从Store获取状态，并将其逐级向下传递给子组件。</p>
-<p>一个重要的特征是，其实现了一个单向的数据流，用于高效的管理state。这就有效的避免了MVC框架中view和model多对多容易出现的各种问题。关于原理的详细介绍，可以参考文后的链接。</p>
-<h2 id="flux架构的实现"><a href="#flux架构的实现" class="headerlink" title="flux架构的实现"></a>flux架构的实现</h2><p>如前所述，Flux是一种架构方式，一种设计思想。因此，Facebook并没有规定其必须如何实现，这也导致其实现版本层出不穷，具体可以参考：</p>
-<p><a href="https://github.com/kriasoft/react-starter-kit/issues/22" target="_blank" rel="external">https://github.com/kriasoft/react-starter-kit/issues/22</a></p>
-<p>其中最为流行的当属Redux，以后再专文详述。<br>本文使用<a href="https://github.com/facebook/flux" target="_blank" rel="external">Facebook提供的flux版本</a>。</p>
-<h1 id="使用flux架构重构Todo程序"><a href="#使用flux架构重构Todo程序" class="headerlink" title="使用flux架构重构Todo程序"></a>使用flux架构重构Todo程序</h1><p>我们将上面实现的React应用简单做些修改，以便理解flux架构的基本概念及设计思想。</p>
-<h2 id="目录结构"><a href="#目录结构" class="headerlink" title="目录结构"></a>目录结构</h2><p>我们将创建独立的目录来保存<code>stores</code>,<code>actions</code>,<code>dispatcher</code>等。目录结构如下：<br><figure class="highlight haml"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div></pre></td><td class="code"><pre><div class="line">src</div><div class="line">-<span class="ruby">- actions</span></div><div class="line">-<span class="ruby">- constants</span></div><div class="line">-<span class="ruby">- dispatcher</span></div><div class="line">-<span class="ruby">- stores</span></div><div class="line">-<span class="ruby">- components</span></div></pre></td></tr></table></figure></p>
-<p>其中<code>constants</code>用于保存一些常量，<code>components</code>就是我们的React组件，对应flux架构中的<code>views</code>。</p>
-<h2 id="Constants"><a href="#Constants" class="headerlink" title="Constants"></a>Constants</h2><p><code>constants/appConstants.js</code>内容很简单，创建了两个我们需要在action中用到的常量。代码如下：</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">var</span> appConstants = &#123;</div><div class="line">  ADD_ITEM: <span class="string">"ADD_ITEM"</span>,</div><div class="line">  REMOVE_ITEM: <span class="string">"REMOVE_ITEM"</span></div><div class="line">&#125;</div><div class="line"></div><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> appConstants</div></pre></td></tr></table></figure>
-<h2 id="Stores"><a href="#Stores" class="headerlink" title="Stores"></a>Stores</h2><p><code>Stores</code>用于集中管理state的变化。<code>stores/todoStore.js</code>文件内容如下：</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div><div class="line">20</div><div class="line">21</div><div class="line">22</div><div class="line">23</div><div class="line">24</div><div class="line">25</div><div class="line">26</div><div class="line">27</div><div class="line">28</div><div class="line">29</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">import</span> AppDispatcher <span class="keyword">from</span> <span class="string">'../dispatcher/AppDispatcher'</span>;</div><div class="line"><span class="keyword">import</span> appConstants <span class="keyword">from</span> <span class="string">'../constants/appConstants'</span>;</div><div class="line"><span class="keyword">import</span> &#123;EventEmitter&#125; <span class="keyword">from</span> <span class="string">'events'</span>;</div><div class="line"></div><div class="line"><span class="keyword">var</span> CHANGE_EVENT = <span class="string">'change'</span>;</div><div class="line"></div><div class="line"><span class="keyword">var</span> _store = &#123;</div><div class="line">  list: []</div><div class="line">&#125;;</div><div class="line"></div><div class="line"><span class="keyword">var</span> addItem = <span class="function"><span class="keyword">function</span>(<span class="params">item</span>)</span>&#123;</div><div class="line">  _store.list.push(item);</div><div class="line">&#125;;</div><div class="line"></div><div class="line"><span class="keyword">var</span> removeItem = <span class="function"><span class="keyword">function</span>(<span class="params">index</span>)</span>&#123;</div><div class="line">  _store.list.splice(index, <span class="number">1</span>);</div><div class="line">&#125;</div><div class="line"></div><div class="line"><span class="keyword">var</span> todoStore = <span class="built_in">Object</span>.assign(&#123;&#125;, EventEmitter.prototype, &#123;</div><div class="line">  addChangeListener: <span class="function"><span class="keyword">function</span>(<span class="params">cb</span>)</span>&#123;</div><div class="line">    <span class="keyword">this</span>.on(CHANGE_EVENT, cb);</div><div class="line">  &#125;,</div><div class="line">  removeChangeListener: <span class="function"><span class="keyword">function</span>(<span class="params">cb</span>)</span>&#123;</div><div class="line">    <span class="keyword">this</span>.removeListener(CHANGE_EVENT, cb);</div><div class="line">  &#125;,</div><div class="line">  getList: <span class="function"><span class="keyword">function</span>(<span class="params"></span>)</span>&#123;</div><div class="line">    <span class="keyword">return</span> _store.list;</div><div class="line">  &#125;,</div><div class="line">&#125;);</div></pre></td></tr></table></figure>
-<p>其中引入<code>events</code>事件机制用于处理<code>store</code>和<code>view</code>之间的事件响应。</p>
-<h2 id="Dispatcher"><a href="#Dispatcher" class="headerlink" title="Dispatcher"></a>Dispatcher</h2><p><code>Dispatcher</code>用于创建一种事件注册分发的机制，可以简单理解为pub/sub模式（严格意义上并不完全是）。<code>dispatcher/AppDispatcher.js</code>代码如下：</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">import</span> &#123; Dispatcher &#125; <span class="keyword">from</span> <span class="string">'flux'</span>;</div><div class="line"></div><div class="line"><span class="keyword">const</span> AppDispatcher = <span class="keyword">new</span> Dispatcher();</div><div class="line"></div><div class="line">AppDispatcher.handleAction = <span class="function"><span class="keyword">function</span>(<span class="params">action</span>)</span>&#123;</div><div class="line">  <span class="keyword">this</span>.dispatch(&#123;</div><div class="line">    source: <span class="string">'VIEW_ACTION'</span>,</div><div class="line">    action: action</div><div class="line">  &#125;);</div><div class="line">&#125;;</div><div class="line"></div><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> AppDispatcher;</div></pre></td></tr></table></figure>
-<p>注册<code>dispatchers</code>的操作一般放在<code>stores</code>里。在<code>stores/todoStore.js</code>文件中:<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div></pre></td><td class="code"><pre><div class="line">AppDispatcher.register(<span class="function"><span class="keyword">function</span>(<span class="params">payload</span>)</span>&#123;</div><div class="line">  <span class="keyword">var</span> action = payload.action;</div><div class="line">  <span class="keyword">switch</span>(action.actionType)&#123;</div><div class="line">    <span class="keyword">case</span> appConstants.ADD_ITEM:</div><div class="line">      addItem(action.data);</div><div class="line">      todoStore.emit(CHANGE_EVENT);</div><div class="line">      <span class="keyword">break</span>;</div><div class="line">    <span class="keyword">case</span> appConstants.REMOVE_ITEM:</div><div class="line">      removeItem(action.data);</div><div class="line">      todoStore.emit(CHANGE_EVENT);</div><div class="line">      <span class="keyword">break</span>;</div><div class="line">    <span class="keyword">default</span>:</div><div class="line">      <span class="keyword">return</span> <span class="literal">true</span>;</div><div class="line">  &#125;</div><div class="line">&#125;);</div></pre></td></tr></table></figure></p>
-<h2 id="actions"><a href="#actions" class="headerlink" title="actions"></a>actions</h2><p>action就是我们所要做的动作，在我们的示例中就是添加todo项目和删除todo项目。下发事件（dispatcher）的操作就定义在<code>actions/todoActions.js</code>里：</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">import</span> AppDispatcher <span class="keyword">from</span> <span class="string">'../dispatcher/AppDispatcher'</span>;</div><div class="line"><span class="keyword">import</span> appConstants <span class="keyword">from</span> <span class="string">'../constants/appConstants'</span>;</div><div class="line"></div><div class="line"><span class="keyword">var</span> todoActions = &#123;</div><div class="line">  addItem: <span class="function"><span class="keyword">function</span>(<span class="params">item</span>)</span>&#123;</div><div class="line">    AppDispatcher.handleAction(&#123;</div><div class="line">      actionType: appConstants.ADD_ITEM,</div><div class="line">      data: item</div><div class="line">    &#125;);</div><div class="line">  &#125;,</div><div class="line">  removeItem: <span class="function"><span class="keyword">function</span>(<span class="params">index</span>)</span>&#123;</div><div class="line">    AppDispatcher.handleAction(&#123;</div><div class="line">      actionType: appConstants.REMOVE_ITEM,</div><div class="line">      data: index</div><div class="line">    &#125;)</div><div class="line">  &#125;</div><div class="line">&#125;</div><div class="line"></div><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> todoActions</div></pre></td></tr></table></figure>
-<h2 id="components"><a href="#components" class="headerlink" title="components"></a>components</h2><p>在<code>components</code>中就是我们之前创建的React组件了，需要做的修改就是将states的管理部分代码移到了stores里。因此，对<code>components/ListContainer.js</code>文件作如下修改：</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div><div class="line">18</div><div class="line">19</div><div class="line">20</div><div class="line">21</div><div class="line">22</div><div class="line">23</div><div class="line">24</div><div class="line">25</div><div class="line">26</div><div class="line">27</div><div class="line">28</div><div class="line">29</div><div class="line">30</div><div class="line">31</div><div class="line">32</div><div class="line">33</div><div class="line">34</div><div class="line">35</div><div class="line">36</div><div class="line">37</div><div class="line">38</div><div class="line">39</div><div class="line">40</div><div class="line">41</div><div class="line">42</div><div class="line">43</div><div class="line">44</div><div class="line">45</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">import</span> React, &#123; Component &#125; <span class="keyword">from</span> <span class="string">'react'</span>;</div><div class="line"><span class="keyword">import</span> AddItem <span class="keyword">from</span> <span class="string">'./AddItem'</span>; </div><div class="line"><span class="keyword">import</span> List <span class="keyword">from</span> <span class="string">'./List'</span>; </div><div class="line"><span class="keyword">import</span> todoStore <span class="keyword">from</span> <span class="string">'../stores/todoStore'</span>;</div><div class="line"><span class="keyword">import</span> todoActions <span class="keyword">from</span> <span class="string">'../actions/todoActions'</span>;</div><div class="line"></div><div class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="class"><span class="keyword">class</span> <span class="title">ListContainer</span> <span class="keyword">extends</span> <span class="title">Component</span> </span>&#123;</div><div class="line">  state = &#123;</div><div class="line">    list: todoStore.getList()</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  componentDidMount = () =&gt; &#123;</div><div class="line">    todoStore.addChangeListener(<span class="keyword">this</span>._onChange);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  componentWillUnmount = () =&gt; &#123;</div><div class="line">    todoStore.removeChangeListener(<span class="keyword">this</span>._onChange);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  handleAddItem = (newItem) =&gt; &#123;</div><div class="line">    todoActions.addItem(newItem);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  handleRemoveItem = (index) =&gt; &#123;</div><div class="line">    todoActions.removeItem(index);</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  _onChange = () =&gt; &#123;</div><div class="line">    <span class="keyword">this</span>.setState(&#123;</div><div class="line">      list: todoStore.getList()</div><div class="line">    &#125;)</div><div class="line">  &#125;</div><div class="line"></div><div class="line">  render = () =&gt; &#123;</div><div class="line">    <span class="keyword">return</span> (</div><div class="line">      &lt;div className="col-sm-6 col-md-offset-3"&gt;</div><div class="line">        &lt;div className="col-sm-12"&gt;</div><div class="line">          &lt;h3 className="text-center"&gt; Todo List &lt;/h3&gt;</div><div class="line">          &lt;AddItem add=&#123;this.handleAddItem&#125;/&gt;</div><div class="line">          &lt;List items=&#123;this.state.list&#125; remove=&#123;this.handleRemoveItem&#125;/&gt;</div><div class="line">        &lt;/div&gt;</div><div class="line">      &lt;/div&gt;</div><div class="line">    )</div><div class="line">  &#125;</div><div class="line">&#125;</div></pre></td></tr></table></figure>
-<p>其中所有state的状态变化均通过stores来处理。可以看到，在这里<code>handleAddItem</code>和<code>handleRemoveItem</code>分别会触发action里定义的动作，然后就会触发在store里注册好的dispatcher的操作，进而完成对state的更改。<code>_onChange</code>事件通过<code>events</code>事件机制处理store和view间数据的同步。</p>
-<p>至此，所有的代码修改完毕，我们可以通过<code>npm start</code>启动应用程序，然后在浏览器中可以通过访问<code>http://localhost:3000/</code>来查看结果了。</p>
-<p>具体代码请移步Github：<br><a href="https://github.com/jiji262/react-flux-demo/tree/master/todoApp-flux" target="_blank" rel="external">react-flux-demo/todoApp-flux</a></p>
-<h1 id="参考链接"><a href="#参考链接" class="headerlink" title="参考链接"></a>参考链接</h1><p><a href="https://github.com/facebook/flux" target="_blank" rel="external">flux offical site</a><br><a href="http://facebook.github.io/flux/docs/overview.html" target="_blank" rel="external">flux documentation</a><br><a href="https://facebook.github.io/react/blog/2014/05/06/flux.html" target="_blank" rel="external">Flux: An Application Architecture for React</a><br><a href="http://www.jackcallister.com/2015/02/26/the-flux-quick-start-guide.html" target="_blank" rel="external">The Flux Quick Start Guide</a><br><a href="https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207" target="_blank" rel="external">A cartoon guide to Flux</a><br><a href="http://blog.andrewray.me/flux-for-stupid-people/" target="_blank" rel="external">Flux For Stupid People</a><br><a href="https://github.com/kriasoft/react-starter-kit/issues/22" target="_blank" rel="external">Which Flux implementation should I use?</a><br><a href="https://scotch.io/tutorials/creating-a-simple-shopping-cart-with-react-js-and-flux" target="_blank" rel="external">Creating A Simple Shopping Cart with React.js and Flux</a><br><a href="https://github.com/ruanyf/extremely-simple-flux-demo" target="_blank" rel="external">ruanyf/extremely-simple-flux-demo</a><br><a href="https://medium.com/@tribou/react-and-flux-for-the-rest-of-us-61f90869d51f#.lpiy12h23" target="_blank" rel="external">Flux: Getting Past the Learning Curve</a><br><a href="https://scotch.io/tutorials/getting-to-know-flux-the-react-js-architecture" target="_blank" rel="external">Getting To Know Flux, the React.js Architecture</a><br><a href="https://tylermcginnis.com/react-js-tutorial-pt-3-architecting-react-js-apps-with-flux-4657ef831895#.17vrxm44o" target="_blank" rel="external">React.js Tutorial Pt 3: Architecting React.js Apps with Flux.</a></p>
-
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/React/">React</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/flux/">flux</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li></ul>
-	</div>
 
       
       
       
-      <div class="clearfix"></div>
-    </div>
+
+      
         
+        <div class="collection-title">
+          <h2 class="archive-year motion-element" id="archive-year-2016">2016</h2>
+        </div>
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/11/28/introduction-to-react-flux/" itemprop="url">
+              
+                <span itemprop="name">手把手教你玩转Rect的flux</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-11-28T20:10:00+08:00"
+              content="2016-11-28" >
+          11-28
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/08/18/ubuntu_1604_web_server_config_LEMP/" itemprop="url">
+              
+                <span itemprop="name">手把手教你从头搭建Web服务器及LEMP环境(使用Ubuntu16.04+Nginx+MySQL+PHP)</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-08-18T20:10:00+08:00"
+              content="2016-08-18" >
+          08-18
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/08/06/nodejs-batch-download-images-with-async-and-bagpipe/" itemprop="url">
+              
+                <span itemprop="name">Nodejs大批量下载图片入坑指南(使用async和bagpipe处理大并发量请求)</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-08-06T20:10:00+08:00"
+              content="2016-08-06" >
+          08-06
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/" itemprop="url">
+              
+                <span itemprop="name">手把手教你为React Boilerplate添加测试代码覆盖率报告</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-07-26T20:10:00+08:00"
+              content="2016-07-26" >
+          07-26
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/04/29/create-your-own-react-boilerplate/" itemprop="url">
+              
+                <span itemprop="name">手把手教你基于ES6架构自己的React Boilerplate项目</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-04-29T20:10:00+08:00"
+              content="2016-04-29" >
+          04-29
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/04/25/2016-04-08-Javascript-IIFE/" itemprop="url">
+              
+                <span itemprop="name">Javascript知识点：IIFE - 立即调用函数</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-04-25T20:10:00+08:00"
+              content="2016-04-25" >
+          04-25
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/04/20/setup-Shadowsocks-on-ubuntu-1604/" itemprop="url">
+              
+                <span itemprop="name"> 科学上网:ubuntu 16.04服务器上搭建Shadowsocks服务</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-04-20T20:10:00+08:00"
+              content="2016-04-20" >
+          04-20
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+      
+      
+      
+
+      
+      
+
+      
+
+  <article class="post post-type-normal" itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+
+      <h1 class="post-title">
+        
+            <a class="post-title-link" href="/2016/04/15/2016-04-15-hexo-github-pages-blog/" itemprop="url">
+              
+                <span itemprop="name">手把手教你使用Hexo + Github Pages搭建个人独立博客</span>
+              
+            </a>
+        
+      </h1>
+
+      <div class="post-meta">
+        <time class="post-time" itemprop="dateCreated"
+              datetime="2016-04-15T20:10:00+08:00"
+              content="2016-04-15" >
+          04-15
+        </time>
+      </div>
+
+    </header>
+  </article>
+
+
+
+    
+
+  </section>
+
+  
+
+
+          
+          </div>
+          
+
+
+          
+
+        </div>
+        
+          
+  
+  <div class="sidebar-toggle">
+    <div class="sidebar-toggle-line-wrap">
+      <span class="sidebar-toggle-line sidebar-toggle-line-first"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-middle"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-last"></span>
+    </div>
   </div>
-  
-</article>
 
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-inner">
 
+      
 
+      
 
-
-
-
-
-
-
-
-  
-    <article id="draft-ubuntu_1604_web_server_config_LEMP" class="article article-type-draft" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/08/18/ubuntu_1604_web_server_config_LEMP/" class="article-date">
-  	<time datetime="2016-08-18T12:10:00.000Z" itemprop="datePublished">2016-08-18</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
+      <section class="site-overview sidebar-panel sidebar-panel-active">
+        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+          <img class="site-author-image" itemprop="image"
+               src="/images/avatar.gif"
+               alt="jiji262" />
+          <p class="site-author-name" itemprop="name">jiji262</p>
+           
+              <p class="site-description motion-element" itemprop="description">去留无意，闲看庭前花开花落；宠辱不惊，漫随天外云卷云舒。</p>
+          
+        </div>
+        <nav class="site-state motion-element">
         
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/08/18/ubuntu_1604_web_server_config_LEMP/">手把手教你从头搭建Web服务器及LEMP环境(使用Ubuntu16.04+Nginx+MySQL+PHP)</a>
-    </h1>
-  
+          
+            <div class="site-state-item site-state-posts">
+              <a href="/">
+                <span class="site-state-item-count">8</span>
+                <span class="site-state-item-name">日志</span>
+              </a>
+            </div>
+          
 
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>拿到一台新装的Linux服务器,该如何配置成一台可以解析动态网页脚本的Web服务器呢? 相信这是很多人都会有的问题。本文将一步一步带你从头开始搭建给予LEMP技术栈的Web服务器,并使其可以正常运行PHP、Nodejs等语言。</p>
-<p>所谓的LEMP技术栈,顾名思义其实就是Linux, Nginx, MySQL, PHP的组合。当然,如果喜欢,你也可以不用Nginx,而去选择Apache,这就是所谓的LAMP技术栈了。</p>
-<p>本文使用Linux版本为Ubuntu 16.04 64位版本。</p>
-<p>TL;DR.</p>
-<h1 id="Ubuntu服务器基本设置"><a href="#Ubuntu服务器基本设置" class="headerlink" title="Ubuntu服务器基本设置"></a>Ubuntu服务器基本设置</h1><h2 id="使用root登录服务器"><a href="#使用root登录服务器" class="headerlink" title="使用root登录服务器"></a>使用root登录服务器</h2><p>首先我们需要使用root用户登录服务器,当然你可以选择很多工具,诸如SecureCRT或者putty等。这里通过ssh命令行登录:<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line"><span class="built_in">local</span>$ ssh root@SERVER_IP_ADDRESS</div></pre></td></tr></table></figure></p>
-<p>前面的<code>local$</code>表示是在本地机器操作,在服务器端,该提示符会类似<code>root@my-remote-server:~$</code>这种形式,后边会看到。</p>
-<p><em>Tips</em>: 如果使用的是腾讯云，其初始登录默认使用的是用户ubuntu，并不是root。因此，使用<code>ssh ubuntu@your_server_ip</code>登录之后可以修改下root的密码，然后就可以切换到用户root了。</p>
-<p>修改密码命令如下：<br><figure class="highlight less"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div></pre></td><td class="code"><pre><div class="line">ubuntu<span class="variable">@VM-42-158-ubuntu:</span>~$ sudo passwd root</div><div class="line">Enter new UNIX <span class="attribute">password</span>:</div><div class="line">Retype new UNIX <span class="attribute">password</span>:</div><div class="line"><span class="attribute">passwd</span>: password updated successfully</div></pre></td></tr></table></figure></p>
-<p>有可能还需要编辑配置文件<code>/etc/ssh/sshd_config</code>中的<code>PermitRootLogin</code>的设置。</p>
-<p>好了之后就可以使用<code>su</code>切换到root。<br><figure class="highlight less"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div></pre></td><td class="code"><pre><div class="line">buntu<span class="variable">@VM-42-158-ubuntu:</span>~$ su</div><div class="line"><span class="attribute">Password</span>:</div><div class="line">root<span class="variable">@VM-42-158-ubuntu</span>:/#</div></pre></td></tr></table></figure></p>
-<h2 id="新增超级用户权限用户"><a href="#新增超级用户权限用户" class="headerlink" title="新增超级用户权限用户"></a>新增超级用户权限用户</h2><p>root用户虽然强大,但是正是由于太强大了,所以显得不够安全,因此通常情况下我们需要创建一个新的用户,然后给他设置超级用户(superuser)权限,这样就可以安全的进行各种操作了。</p>
-<p>使用root用户登录,做如下操作:<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div></pre></td><td class="code"><pre><div class="line">root@my-remote-server:~$ adduser user</div><div class="line">root@my-remote-server:~$ usermod <span class="_">-a</span>G sudo user</div></pre></td></tr></table></figure></p>
-<p>这里就将新创建的用户加入了sudo用户组,就具有了超级用户的权限。更详细的信息可以参考<a href="https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos">这个教程</a>。</p>
-<p>然后我们就可以以新创建的用户登录了:<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div></pre></td><td class="code"><pre><div class="line">root@my-remote-server:~<span class="comment"># su - user</span></div><div class="line">user@my-remote-server:~$</div></pre></td></tr></table></figure></p>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/LEMP/">LEMP</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Nginx/">Nginx</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Ubuntu/">Ubuntu</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端基础/">前端基础</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/服务器配置/">服务器配置</a></li></ul>
-	</div>
+          
 
-      
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/08/18/ubuntu_1604_web_server_config_LEMP/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
-    </div>
+          
+            <div class="site-state-item site-state-tags">
+              
+                <span class="site-state-item-count">25</span>
+                <span class="site-state-item-name">标签</span>
+              
+            </div>
+          
+
+        </nav>
+
         
-  </div>
-  
-</article>
 
+        <div class="links-of-author motion-element">
+          
+            
+              <span class="links-of-author-item">
+                <a href="https://github.com/jiji262" target="_blank" title="GitHub">
+                  
+                    <i class="fa fa-fw fa-github"></i>
+                  
+                  GitHub
+                </a>
+              </span>
+            
+            
+            
+          
+        </div>
 
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-nodejs-batch-download-images-with-async-and-bagpipe" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/08/06/nodejs-batch-download-images-with-async-and-bagpipe/" class="article-date">
-  	<time datetime="2016-08-06T12:10:00.000Z" itemprop="datePublished">2016-08-06</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
         
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/08/06/nodejs-batch-download-images-with-async-and-bagpipe/">Nodejs大批量下载图片入坑指南(使用async和bagpipe处理大并发量请求)</a>
-    </h1>
-  
-
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>故事还得从头说起。<a href="http://business.sohu.com/20160722/n460493827.shtml">乌云网</a>挂掉之后,<a href="http://drops.wooyun.org/">乌云知识库</a>也无法访问了。曾经,在上面看到那么多优秀的安全类文章,一下子看不到了,颇觉得有点不适应。还好网上流传着民间的各种版本,于是我收集了一下,放在了<a href="https://github.com/jiji262/wooyun_articles">Github</a>上。这些文章只是一些html文件,并不包含页面上的图片。幸运的是,图片的域名static.wooyun.com还可以继续访问,因此有必要把这些图片也抓取下来。</p>
-<h4 id="Wooyun-Drops-文章在线浏览"><a href="#Wooyun-Drops-文章在线浏览" class="headerlink" title="Wooyun Drops 文章在线浏览"></a>Wooyun Drops 文章在线浏览</h4><p><a href="https://jiji262.github.io/wooyun_articles/">Wooyun Drops 文章在线浏览</a><br><a href="https://github.com/jiji262/wooyun_articles">Github: wooyun_articles</a></p>
-<h2 id="使用Nodejs下载图片"><a href="#使用Nodejs下载图片" class="headerlink" title="使用Nodejs下载图片"></a>使用Nodejs下载图片</h2><p>抓取图片链接的过程在此不再详述,无非就是打开每个html页面,找到其中img标签的src属性。我们拿到了这些html页面的图片链接,是这个样子的:</p>
-<figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div><div class="line">16</div><div class="line">17</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">var</span> imageLinks = [</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/2016031513484536696130.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/2016031513484767273224.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/2016031513485057874324.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/2016031513485211060411.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/201603151348542560759.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/201603151348563741969.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/201603151348582588879.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/201603151349001461288.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20160315/201603151349032455899.png'</span>,</div><div class="line">    ......</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20150714/2015071404144944570.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20150714/2015071404144966345.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20150714/2015071404144915704.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20150714/2015071404144980399.png'</span>,</div><div class="line">    <span class="string">'http://static.wooyun.org//drops/20150714/2015071404144927633.png'</span></div><div class="line">];</div></pre></td></tr></table></figure>
-<p>我们将其定义为一个模块备用(总共大约有13000个图片链接)。</p>
-<p>在Nodejs中下载图片有很多解决方案,比如可以使用npm包<a href="https://github.com/kevva/download">download</a>。本文中使用比较简单的版本,具体实现如下:<br><figure class="highlight javascript"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div><div class="line">11</div><div class="line">12</div><div class="line">13</div><div class="line">14</div><div class="line">15</div></pre></td><td class="code"><pre><div class="line"><span class="keyword">var</span> fs = <span class="built_in">require</span>(<span class="string">"fs"</span>);</div><div class="line"><span class="keyword">var</span> path = <span class="built_in">require</span>(<span class="string">'path'</span>);</div><div class="line"><span class="keyword">var</span> request = <span class="built_in">require</span>(<span class="string">'request'</span>);</div><div class="line"></div><div class="line"><span class="keyword">var</span> downloadImage = <span class="function"><span class="keyword">function</span>(<span class="params">src, dest, callback</span>) </span>&#123;</div><div class="line">    request.head(src, <span class="function"><span class="keyword">function</span>(<span class="params">err, res, body</span>) </span>&#123;</div><div class="line">        <span class="comment">// console.log('content-type:', res.headers['content-type']);</span></div><div class="line">        <span class="comment">// console.log('content-length:', res.headers['content-length']);</span></div><div class="line">        <span class="keyword">if</span> (src) &#123;</div><div class="line">            request(src).pipe(fs.createWriteStream(dest)).on(<span class="string">'close'</span>, <span class="function"><span class="keyword">function</span>(<span class="params"></span>) </span>&#123;</div><div class="line">                callback(<span class="literal">null</span>, dest);</div><div class="line">            &#125;);</div><div class="line">        &#125;</div><div class="line">    &#125;);</div><div class="line">&#125;;</div></pre></td></tr></table></figure></p>
-<p>代码来源: <a href="http://stackoverflow.com/questions/12740659/downloading-images-with-node-js">stackoverflow</a>。</p>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/async/">async</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/bagpipe/">bagpipe</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/nodejs/">nodejs</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/网页爬虫/">网页爬虫</a></li></ul>
-	</div>
-
-      
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/08/06/nodejs-batch-download-images-with-async-and-bagpipe/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
-    </div>
         
-  </div>
-  
-</article>
 
-
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-react-testing-with-karma-and-webpack-and-coverage-report" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/" class="article-date">
-  	<time datetime="2016-07-26T12:10:00.000Z" itemprop="datePublished">2016-07-26</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
         
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/">手把手教你为React Boilerplate添加测试代码覆盖率报告</a>
-    </h1>
-  
-
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>中，jiji262从零开始创建了一个react的boilerplate，并使用webpack进行build，使其支持ES6，同时使用karma＋mocha等进行单元测试。虽然单元测试有了，但是代码中哪些写了测试，哪些没写呢？本文就将在<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>的基础上为其增加生成代码覆盖率的功能。</p>
-<h3 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h3><p>本文的最终代码可以在<a href="https://github.com/jiji262/react_boilerplate/tree/master/_tutorial_/react_boilerplate_v8">react_boilerplate_v8</a>中查看。</p>
-<h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><h3 id="react-boilerplate代码"><a href="#react-boilerplate代码" class="headerlink" title="react boilerplate代码"></a>react boilerplate代码</h3><p>首先拿到<a href="http://jiji262.github.io/2016/04/29/create-your-own-react-boilerplate/">上一篇文章</a>的代码：</p>
-<figure class="highlight vala"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div></pre></td><td class="code"><pre><div class="line"><span class="meta"># git clone https://github.com/jiji262/react_boilerplate.git</span></div><div class="line"></div><div class="line"><span class="meta"># cd _tutorial_/react_boilerplate_v6</span></div></pre></td></tr></table></figure>
-<p>在正式开始之前，我们将对之前的代码做一些简单的修改，<code>app</code>目录用于存放源代码，<code>test</code>目录用于存放测试文件，文件结构如下：</p>
-<figure class="highlight gherkin"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div></pre></td><td class="code"><pre><div class="line">|<span class="string">____app</div><div class="line"></span>|<span class="string"> </span>|____components</div><div class="line">|<span class="string"> </span>|<span class="string"> </span>|<span class="string">____FooBar.js</div><div class="line"></span>|<span class="string"> </span>|<span class="string"> </span>|<span class="string">____HelloWorld.js</div><div class="line"></span>|<span class="string"> </span>|<span class="string">____index.js</div><div class="line"></span>|____test</div><div class="line">|<span class="string"> </span>|____components</div><div class="line">|<span class="string"> </span>|<span class="string"> </span>|<span class="string">____HelloWorld-spec.js</div><div class="line"></span>|<span class="string"> </span>|<span class="string">____index.spec.js</span></div></pre></td></tr></table></figure>
-<p>其中<code>components</code>目录用于存放React组件，其中有两个小的示例。具体代码可以参考<a href="https://github.com/jiji262/react_boilerplate/tree/master/_tutorial_/react_boilerplate_v7">Github</a>.</p>
-<h3 id="build和test"><a href="#build和test" class="headerlink" title="build和test"></a>build和test</h3><p>现在在我们的项目目录下可以通过如下命令来运行和测试代码了。</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div></pre></td><td class="code"><pre><div class="line"><span class="comment"># npm run dev # 开发环境，运行后使用http://localhost:3000/看到效果</span></div><div class="line"></div><div class="line"><span class="comment"># npm build  # 生产环境编译</span></div><div class="line"></div><div class="line"><span class="comment"># npm run test # 使用karma+mocha进行测试</span></div></pre></td></tr></table></figure>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/coverage/">coverage</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/karma/">karma</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/react/">react</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/webpack/">webpack</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li></ul>
-	</div>
-
-      
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/07/26/react-testing-with-karma-and-webpack-and-coverage-report/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
-    </div>
         
-  </div>
-  
-</article>
 
-
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-create-your-own-react-boilerplate" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/04/29/create-your-own-react-boilerplate/" class="article-date">
-  	<time datetime="2016-04-29T12:10:00.000Z" itemprop="datePublished">2016-04-29</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
         
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/04/29/create-your-own-react-boilerplate/">手把手教你基于ES6架构自己的React Boilerplate项目</a>
-    </h1>
-  
 
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h3 id="Update"><a href="#Update" class="headerlink" title="Update"></a><strong>Update</strong></h3><ul>
-<li>[20160725] Facebook 官方提供了一个可以生成React Starter项目的工具，有兴趣可以看下：<a href="https://github.com/facebookincubator/create-react-app">create-react-app</a></li>
-</ul>
-<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p><code>React</code>技术之火爆无须多言，其与<code>webpack</code>的完美结合，也让二者毋庸置疑的成为天生一对。为了进行<code>React</code>的快速和规范化开发，开源社区中涌现了很多<code>React</code>+<code>webpack</code>的<code>boilerplate</code>项目。通过使用这些<code>boilerplate</code>，我们可以快速的创建一个React项目的架构。</p>
-<p><a href="https://github.com/jiji262">jiji262</a>之前专门创建了一个Github项目用于收集这些<code>boilerplate</code>：<a href="http://jiji262.github.io/awesome-react-boilerplate/">awesome-react-boilerplate</a>。当然这里不可能完整收录，但是目前为止已经有近30个了。连boilerplate都这么多，真让我们眼花缭乱，无从下手。</p>
-<p>当然，由于每个人的使用习惯和技术背景的不同，每个<code>boilerplate</code>都会有自己的侧重点，因此即便是公认比较好的boilerplate项目也未必适合所有人。我们拿到这些开源项目，只是知其然但是并不知其所以然。<a href="https://github.com/jiji262">jiji262</a>相信，只有适合自己的，才是最好的。这就是本文的初衷，<a href="https://github.com/jiji262">jiji262</a>会追根溯源，从项目开发的蛮荒阶段开始，搭建开发环境，配置<code>webpack</code>，在<code>React</code>项目中使用<code>webpack</code>，搭建项目的测试环境，一步一步构建适合适合自己的<code>React</code> + <code>webpack</code>起始项目。</p>
-<p>本文陆陆续续写了将近一个月的时间，所使用的技术和依赖库均选用目前最新版本，其间大大小小的坑踩过不知道多少。本文供入门参考，如果你是前端大牛，请直接忽略此文。</p>
-<p>当然，如果读后觉得对你有帮助，还请关注<a href="https://github.com/jiji262">jiji262的Github</a>。</p>
-<p>TL;DR</p>
-<h3 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h3><p>本文所有代码可以在我的Github中找到：</p>
-<p><a href="https://github.com/jiji262/react_boilerplate">react_boilerplate</a></p>
-<h3 id="将使用的技术栈"><a href="#将使用的技术栈" class="headerlink" title="将使用的技术栈"></a>将使用的技术栈</h3><p>如前所述，本文的主要目的是构建适合适合自己的<code>React</code> + <code>webpack</code>起始项目。与其他多数类似项目不同的是，我们不仅要支持ES6，使用webpack，而且要搭建一套相对完整的单元测试和自动化测试体系。本文主要使用到的相关技术如下：</p>
-<ul>
-<li>React</li>
-<li>webpack</li>
-<li>babel</li>
-<li>ES6</li>
-<li>mocha</li>
-<li>chai</li>
-<li>sinon</li>
-<li>karma</li>
-<li>phantomJS</li>
-</ul>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/karma/">karma</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/mocha/">mocha</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/react/">react</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/sinon/">sinon</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/webpack/">webpack</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li></ul>
-	</div>
+
+      </section>
 
       
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/04/29/create-your-own-react-boilerplate/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
+
     </div>
+  </aside>
+
+
         
-  </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="copyright" >
   
-</article>
-
-
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-2016-04-08-Javascript-IIFE" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/04/25/2016-04-08-Javascript-IIFE/" class="article-date">
-  	<time datetime="2016-04-25T12:10:00.000Z" itemprop="datePublished">2016-04-25</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/04/25/2016-04-08-Javascript-IIFE/">Javascript知识点：IIFE - 立即调用函数</a>
-    </h1>
-  
-
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p>Immediately-invoked Function Expression（IIFE，立即调用函数），简单的理解就是定义完成函数之后立即执行。因此有时候也会被称为“自执行的匿名函数”（self-executing anonymous function）。</p>
-<p>IIFE的叫法最早见于Ben Alman的文章。文章中Ben Alman 已经解释得很清楚了，希望定义自执行函数式常见的语法错误有两种：</p>
-<p>1) <code>function (){ }()</code></p>
-<p>期望是立即调用一个匿名函数表达式，结果是进行了函数声明，函数声明必须要有标识符做为函数名称。</p>
-<p>2) <code>function g(){ }()</code></p>
-<p>期望是立即调用一个具名函数表达式，结果是声明了函数 g。末尾的括号作为分组运算符，必须要提供表达式做为参数。<br>所以那些匿名函数附近使用括号或一些一元运算符的惯用法，就是来引导解析器，指明运算符附近是一个表达式。</p>
-<p>按照这个理解，可以举出五类，超过十几种的让匿名函数表达式立即调用的写法：</p>
-<p><strong>1）使用括号</strong></p>
-<pre><code>( function() {}() );
-( function() {} )();
-[ function() {}() ];
-</code></pre><p><strong>2）使用一元操作符</strong></p>
-<pre><code>~ function() {}();
-! function() {}();
-+ function() {}();
-- function() {}();
-</code></pre><p><strong>3）使用void等操作符</strong></p>
-<pre><code>delete function() {}();
-typeof function() {}();
-void function() {}();
-</code></pre><p><strong>4）使用表达式</strong></p>
-<pre><code>var i = function(){ return 10; }();
-true &amp;&amp; function(){ /* code */ }();
-0, function(){ /* code */ }();
-1 ^ function() {}();
-1 &gt; function() {}();
-</code></pre><p><strong>5）使用new关键字</strong></p>
-<pre><code>new function(){ /* code */ }
-
-new function(){ /* code */ }() //如果没有参数，最后的()就不需要了
-</code></pre>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/IIFE/">IIFE</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端/">前端</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/前端基础/">前端基础</a></li></ul>
-	</div>
-
-      
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/04/25/2016-04-08-Javascript-IIFE/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
-    </div>
-        
-  </div>
-  
-</article>
-
-
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-setup-Shadowsocks-on-ubuntu-1604" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/04/20/setup-Shadowsocks-on-ubuntu-1604/" class="article-date">
-  	<time datetime="2016-04-20T12:10:00.000Z" itemprop="datePublished">2016-04-20</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/04/20/setup-Shadowsocks-on-ubuntu-1604/"> 科学上网:ubuntu 16.04服务器上搭建Shadowsocks服务</a>
-    </h1>
-  
-
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>科学上网应该是必备技能了，但是一些免费的方案如goagent等实在是太不稳定。购买自己的服务器，然后自己搭建梯子不失为一种较好的解决方案。本文就来在ubuntu 16.04服务器上使用Shadowsocks搭建自己的科学上网工具。</p>
-<p>Shadowsocks由于政策原因，在百度里是搜不到的，因此本文也随时可能被河蟹，关注公众号以防万一吧！</p>
-<h2 id="shadowsocks-服务器安装"><a href="#shadowsocks-服务器安装" class="headerlink" title="shadowsocks 服务器安装"></a>shadowsocks 服务器安装</h2><p>更新软件源<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo apt-get update</div></pre></td></tr></table></figure></p>
-<p>然后安装 PIP 环境<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo apt-get install python-pip</div></pre></td></tr></table></figure></p>
-<p>直接安装 shadowsocks<br><figure class="highlight cmake"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo pip <span class="keyword">install</span> shadowsocks</div></pre></td></tr></table></figure></p>
-<h2 id="运行-shadowsocks-服务器"><a href="#运行-shadowsocks-服务器" class="headerlink" title="运行 shadowsocks 服务器"></a>运行 shadowsocks 服务器</h2><p>启动命令如下：如果要停止运行，将命令中的start改成stop。<br><figure class="highlight stylus"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo ssserver -<span class="selector-tag">p</span> <span class="number">8388</span> -k password -m rc4-md5 -d start</div></pre></td></tr></table></figure></p>
-<p>也可以使用配置文件进行配置，方法创建<code>/etc/shadowsocks.json</code>文件，填入如下内容：<br><figure class="highlight json"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div></pre></td><td class="code"><pre><div class="line">&#123;</div><div class="line">    <span class="attr">"server"</span>:<span class="string">"my_server_ip"</span>,</div><div class="line">    <span class="attr">"server_port"</span>:<span class="number">8388</span>,</div><div class="line">    <span class="attr">"local_address"</span>: <span class="string">"127.0.0.1"</span>,</div><div class="line">    <span class="attr">"local_port"</span>:<span class="number">1080</span>,</div><div class="line">    <span class="attr">"password"</span>:<span class="string">"mypassword"</span>,</div><div class="line">    <span class="attr">"timeout"</span>:<span class="number">300</span>,</div><div class="line">    <span class="attr">"method"</span>:<span class="string">"rc4-md5"</span></div><div class="line">&#125;</div></pre></td></tr></table></figure></p>
-<p>各字段的含义：</p>
-<table>
-<thead>
-<tr>
-<th>字段</th>
-<th style="text-align:left">含义</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>server</td>
-<td style="text-align:left">服务器 IP (IPv4/IPv6)，注意这也将是服务端监听的 IP 地址</td>
-</tr>
-<tr>
-<td>server_port</td>
-<td style="text-align:left">服务器端口</td>
-</tr>
-<tr>
-<td>local_port</td>
-<td style="text-align:left">本地端端口</td>
-</tr>
-<tr>
-<td>password</td>
-<td style="text-align:left">用来加密的密码</td>
-</tr>
-<tr>
-<td>timeout</td>
-<td style="text-align:left">超时时间（秒）</td>
-</tr>
-<tr>
-<td>method</td>
-<td style="text-align:left">加密方法，可选择 “bf-cfb”, “aes-256-cfb”, “des-cfb”, “rc4″, 等等。</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Tips</strong>: 加密方式推荐使用rc4-md5，因为 RC4 比 AES 速度快好几倍，如果用在路由器上会带来显著性能提升。旧的 RC4 加密之所以不安全是因为 Shadowsocks 在每个连接上重复使用 key，没有使用 IV。现在已经重新正确实现，可以放心使用。更多可以看 issue。</p>
-<p><strong>Tips</strong>: 如果需要配置多个用户,可以这样来设置:<br><figure class="highlight json"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div><div class="line">8</div><div class="line">9</div><div class="line">10</div></pre></td><td class="code"><pre><div class="line">&#123;</div><div class="line">    <span class="attr">"server"</span>:<span class="string">"my_server_ip"</span>,</div><div class="line">    <span class="attr">"port_password"</span>: &#123;</div><div class="line">        <span class="attr">"端口1"</span>: <span class="string">"密码1"</span>,</div><div class="line">        <span class="attr">"端口2"</span>: <span class="string">"密码2"</span></div><div class="line">    &#125;,</div><div class="line">    <span class="attr">"timeout"</span>:<span class="number">300</span>,</div><div class="line">    <span class="attr">"method"</span>:<span class="string">"rc4-md5"</span>,</div><div class="line">    <span class="attr">"fast_open"</span>: <span class="literal">false</span></div><div class="line">&#125;</div></pre></td></tr></table></figure></p>
-<p>创建完毕后，赋予文件权限：<br><figure class="highlight dts"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo chmod <span class="number">755</span> <span class="meta-keyword">/etc/</span>shadowsocks.json</div></pre></td></tr></table></figure></p>
-<p>为了支持这些加密方式，你要需要安装<br><figure class="highlight vim"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo apt–<span class="built_in">get</span> install <span class="keyword">python</span>–m2crypto</div></pre></td></tr></table></figure></p>
-<p>然后使用配置文件在后台运行：<br><figure class="highlight stylus"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo ssserver -c /etc/shadowsocks<span class="selector-class">.json</span> -d start</div></pre></td></tr></table></figure></p>
-<h2 id="配置开机自启动"><a href="#配置开机自启动" class="headerlink" title="配置开机自启动"></a>配置开机自启动</h2><p>编辑 /etc/rc.local 文件<br><figure class="highlight applescript"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">sudo vi /etc/rc.<span class="keyword">local</span></div></pre></td></tr></table></figure></p>
-<p>在 exit 0 这一行的上边加入如下<br><figure class="highlight dts"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line"><span class="meta-keyword">/usr/</span>local<span class="meta-keyword">/bin/</span>ssserver –c <span class="meta-keyword">/etc/</span>shadowsocks.json</div></pre></td></tr></table></figure></p>
-<p>或者 不用配置文件 直接加入命令启动如下：<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div></pre></td><td class="code"><pre><div class="line">/usr/<span class="built_in">local</span>/bin/ssserver -p 8388 -k password -m aes-256-cfb <span class="_">-d</span> start</div></pre></td></tr></table></figure></p>
-<p>到此重启服务器后，会自动启动。</p>
-<h2 id="安装和配置shadowsocks客户端"><a href="#安装和配置shadowsocks客户端" class="headerlink" title="安装和配置shadowsocks客户端"></a>安装和配置shadowsocks客户端</h2><p>最新版本的shadowsocks客户端可以从<a href="https://github.com/shadowsocks/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E" target="_blank" rel="external">其Github上下载</a>.<br>客户端配置及使用方法可以<a href="http://www.ishadowsocks.org/" target="_blank" rel="external">参考这里的教程</a>。<br>iPhone及安卓手机上的配置,可以<a href="http://www.jianshu.com/p/08ba65d1f91a" target="_blank" rel="external">参考这个教程</a>。</p>
-<p>需要特别注意的是,在Chrome上需要设置代理为SOCKS v5模式,127.0.0.1:1080,建议安装SwitchySharp扩展. 具体示例可以<a href="http://shadowkong.com/archives/1802" target="_blank" rel="external">参考这里</a>。</p>
-<h2 id="Reference"><a href="#Reference" class="headerlink" title="Reference"></a>Reference</h2><p><a href="https://github.com/shadowsocks/shadowsocks" target="_blank" rel="external">shadowsocks</a><br><a href="https://shadowsocks.org/" target="_blank" rel="external">shadowsocks.org</a><br><a href="https://www.douban.com/note/534175318/" target="_blank" rel="external">教你一步一步自己搭梯子</a><br><a href="http://wuchong.me/blog/2015/02/02/shadowsocks-install-and-optimize/" target="_blank" rel="external">shadowsocks-install-and-optimize</a></p>
-<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>最后的自然是福利。如果没有自己的服务器又想科学上网，可以私信我，我可以共享几个账号供测试使用。</p>
-<p>另外，由于微信限制，文中所有链接均无法显示，请直接点击阅读原文查看。</p>
-
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Shadowsocks/">Shadowsocks</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/工具/">工具</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/翻墙/">翻墙</a></li></ul>
-	</div>
-
-      
-      
-      
-      <div class="clearfix"></div>
-    </div>
-        
-  </div>
-  
-</article>
-
-
-
-
-
-
-
-
-
-
-
-  
-    <article id="post-2016-04-15-hexo-github-pages-blog" class="article article-type-post" itemscope itemprop="blogPost">
-  
-    <div class="article-meta">
-      <a href="/2016/04/15/2016-04-15-hexo-github-pages-blog/" class="article-date">
-  	<time datetime="2016-04-15T12:10:00.000Z" itemprop="datePublished">2016-04-15</time>
-</a>
-    </div>
-  
-  <div class="article-inner">
-    
-      <input type="hidden" class="isFancy" />
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2016/04/15/2016-04-15-hexo-github-pages-blog/">手把手教你使用Hexo + Github Pages搭建个人独立博客</a>
-    </h1>
-  
-
-      </header>
-      
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <h2 id="系统环境配置"><a href="#系统环境配置" class="headerlink" title="系统环境配置"></a>系统环境配置</h2><p>要使用Hexo，需要在你的系统中支持Nodejs以及Git，如果还没有，那就开始安装吧！</p>
-<h3 id="安装Node-js"><a href="#安装Node-js" class="headerlink" title="安装Node.js"></a>安装Node.js</h3><p><a href="https://nodejs.org/download/">下载Node.js</a><br>参考地址：<a href="http://www.w3cschool.cc/nodejs/nodejs-install-setup.html">安装Node.js</a></p>
-<h3 id="安装Git"><a href="#安装Git" class="headerlink" title="安装Git"></a>安装Git</h3><p>下载地址：<a href="http://git-scm.com/download/">http://git-scm.com/download/</a></p>
-<h3 id="安装Hexo"><a href="#安装Hexo" class="headerlink" title="安装Hexo"></a>安装Hexo</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div><div class="line">5</div><div class="line">6</div><div class="line">7</div></pre></td><td class="code"><pre><div class="line">$ <span class="built_in">cd</span> d:/hexo</div><div class="line">$ npm install hexo-cli -g</div><div class="line">$ hexo init blog</div><div class="line">$ <span class="built_in">cd</span> blog</div><div class="line">$ npm install</div><div class="line">$ hexo g <span class="comment"># 或者hexo generate</span></div><div class="line">$ hexo s <span class="comment"># 或者hexo server，可以在http://localhost:4000/ 查看</span></div></pre></td></tr></table></figure>
-<p>这里有必要提下Hexo常用的几个命令：</p>
-<ol>
-<li>hexo generate (hexo g) 生成静态文件，会在当前目录下生成一个新的叫做public的文件夹</li>
-<li>hexo server (hexo s) 启动本地web服务，用于博客的预览</li>
-<li>hexo deploy (hexo d) 部署播客到远端（比如github, heroku等平台）</li>
-</ol>
-<p>另外还有其他几个常用命令：<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div></pre></td><td class="code"><pre><div class="line">$ hexo new <span class="string">"postName"</span> <span class="comment">#新建文章</span></div><div class="line">$ hexo new page <span class="string">"pageName"</span> <span class="comment">#新建页面</span></div></pre></td></tr></table></figure></p>
-<p>常用简写<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div><div class="line">3</div><div class="line">4</div></pre></td><td class="code"><pre><div class="line">$ hexo n == hexo new</div><div class="line">$ hexo g == hexo generate</div><div class="line">$ hexo s == hexo server</div><div class="line">$ hexo d == hexo deploy</div></pre></td></tr></table></figure></p>
-<p>常用组合<br><figure class="highlight bash"><table><tr><td class="gutter"><pre><div class="line">1</div><div class="line">2</div></pre></td><td class="code"><pre><div class="line">$ hexo d -g <span class="comment">#生成部署</span></div><div class="line">$ hexo s -g <span class="comment">#生成预览</span></div></pre></td></tr></table></figure></p>
-<p>现在我们打开<a href="http://localhost:4000/">http://localhost:4000/</a> 已经可以看到一篇内置的blog了。<br><img src="http://7xsxyo.com1.z0.glb.clouddn.com/2016/04/15/FgBbsEvswR84bkwXSjIRBne9bX9q648.jpg" alt=""></p>
-      
-    </div>
-    
-    <div class="article-info article-info-index">
-      
-      
-	<div class="article-tag tagcloud">
-		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Github/">Github</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Hexo/">Hexo</a></li></ul>
-	</div>
-
-      
-      
-      
-        <p class="article-more-link">
-          <a  href="/2016/04/15/2016-04-15-hexo-github-pages-blog/#more">more >></a>
-        </p>
-      
-      <div class="clearfix"></div>
-    </div>
-        
-  </div>
-  
-</article>
-
-
-
-
-
-
-
-
-
-
-
-  
-  
+  &copy;  2015 - 
+  <span itemprop="copyrightYear">2017</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">jiji262</span>
 </div>
-      <footer id="footer">
-  <div class="outer">
-    <div id="footer-info">
-    	<div class="footer-left">
-    		&copy; 2017 jiji262
-    	</div>
-      	<div class="footer-right">
-      		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
-      	</div>
+
+
+<div class="powered-by">
+  由 <a class="theme-link" href="https://hexo.io">Hexo</a> 强力驱动
+</div>
+
+<div class="theme-info">
+  主题 -
+  <a class="theme-link" href="https://github.com/iissnan/hexo-theme-next">
+    NexT.Pisces
+  </a>
+</div>
+
+
+        
+
+        
+      </div>
+    </footer>
+
+    <div class="back-to-top">
+      <i class="fa fa-arrow-up"></i>
     </div>
   </div>
-</footer>
-    </div>
+
+  
+
+<script type="text/javascript">
+  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
+    window.Promise = null;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
+
+  
+  <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
+
+  
+  <script type="text/javascript" src="/lib/jquery_lazyload/jquery.lazyload.js?v=1.9.7"></script>
+
+  
+  <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
+
+  
+  <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
+
+  
+  <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+
+
+  
+
+
+  <script type="text/javascript" src="/js/src/utils.js?v=5.1.0"></script>
+
+  <script type="text/javascript" src="/js/src/motion.js?v=5.1.0"></script>
+
+
+
+  
+  
+
+
+  <script type="text/javascript" src="/js/src/affix.js?v=5.1.0"></script>
+
+  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=5.1.0"></script>
+
+
+
+  
+  
+    <script type="text/javascript" id="motion.page.archive">
+      $('.archive-year').velocity('transition.slideLeftIn');
+    </script>
+  
+
+
+  
+
+
+  <script type="text/javascript" src="/js/src/bootstrap.js?v=5.1.0"></script>
+
+
+
+  
+
+  
     
-  <link rel="stylesheet" href="/fancybox/jquery.fancybox.css">
+  
+
+  <script type="text/javascript">
+    var duoshuoQuery = {short_name:"jiji262"};
+    (function() {
+      var ds = document.createElement('script');
+      ds.type = 'text/javascript';ds.async = true;
+      ds.id = 'duoshuo-script';
+      ds.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') + '//static.duoshuo.com/embed.js';
+      ds.charset = 'UTF-8';
+      (document.getElementsByTagName('head')[0]
+      || document.getElementsByTagName('body')[0]).appendChild(ds);
+    })();
+  </script>
+
+  
+    
+    
+    <script src="/lib/ua-parser-js/dist/ua-parser.min.js?v=0.7.9"></script>
+    <script src="/js/src/hook-duoshuo.js"></script>
+  
 
 
-<script>
-	var yiliaConfig = {
-		fancybox: true,
-		mathjax: true,
-		animate: undefined,
-		isHome: true,
-		isPost: false,
-		isArchive: false,
-		isTag: false,
-		isCategory: false,
-		open_in_new: undefined
-	}
-</script>
-<script src="http://7.url.cn/edu/jslib/comb/require-2.1.6,jquery-1.9.1.min.js"></script>
-<script src="/js/main.js"></script>
 
 
 
 
 
 
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-    tex2jax: {
-        inlineMath: [ ['$','$'], ["\\(","\\)"]  ],
-        processEscapes: true,
-        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
-    }
-});
-
-MathJax.Hub.Queue(function() {
-    var all = MathJax.Hub.getAllJax(), i;
-    for(i=0; i < all.length; i += 1) {
-        all[i].SourceElement().parentNode.className += ' has-jax';                 
-    }       
-});
-</script>
-
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-</script>
 
 
-  </div>
+
+
+
+  
+  
+
+  
+
+  
+
+  
+
+  
+
+
 </body>
 </html>
