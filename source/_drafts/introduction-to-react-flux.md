@@ -1,6 +1,6 @@
 title: "手把手教你玩转Rect的flux"
 layout: post
-date: 2016-09-28 20:10
+date: 2016-11-28 20:10
 comments: true
 tags: [前端, React, flux]
 
